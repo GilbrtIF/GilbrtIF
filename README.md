@@ -22,7 +22,7 @@
 
 ## Contact Me 📞
 
-* 📧 **Email:** [gilbertcrumtotmey@gmail.com](mailto:email.anda@gmail.com)
-* 💼 **LinkedIn:** [Gilbert Christian R](www.linkedin.com/in/gilbert-christianr/)
+* 📧 **Email:** [gilbertcrumtotmey@gmail.com](mailto:gilbertcrumtotmey@gmail.com)
+* 💼 **LinkedIn:** [Gilbert Christian R](https://www.linkedin.com/in/gilbert-christianr/)
 * 📸 **Instagram:** [@gilbrt0_](https://www.instagram.com/gilbrt0_/)
 
