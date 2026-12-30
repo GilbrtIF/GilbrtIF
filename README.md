@@ -1,54 +1,72 @@
 # Hi, I'm Gilbert 👋
 
-**Informatics student at UPN "Veteran" Jawa Timur, Indonesia · Open to full-stack development internships**
+**Informatics Student at UPN "Veteran" Jawa Timur, Indonesia**
 
-I build web apps for small businesses. Lately, I’ve been working on a question that comes up in retail: when the number on the screen doesn’t match what’s on the shelf, how can staff find out what happened?
+I enjoy building practical web applications, working with data, and exploring computer networks. My journey started with computer networking in vocational school and has grown into full-stack development and data analytics.
 
-That question takes me from sketching workflows in Figma to building React interfaces and writing APIs with Express.js. I’m also part of the **AI Full-Stack Developer** cohort in **Asah 2026**, led by Dicoding.
+Currently part of the **AI Full-Stack Developer** cohort at **Asah 2026**, led by Dicoding.
 
-[Email me](mailto:gilbertcrumtotmey@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gilbert-christianr/) · [Instagram](https://www.instagram.com/gilbrt0_/)
-
-## Featured projects
-
-### [titikStok](https://github.com/GilbrtIF/titikStok) · Inventory management for small shops
-
-I’m building titikStok to help shop owners and staff record incoming and outgoing goods, compare physical counts with recorded stock, and trace discrepancies.
-
-One detail I care about is how the app handles mistakes. When staff reverse a transaction, the history links the correction to the original entry so they can see what changed and why.
-
-**Built with** React, Tailwind CSS, Express.js and PostgreSQL
-
-### [SuburOnline](https://github.com/GilbrtIF/TokoSubur) · Asah 2026 team project
-
-I worked with a six-person team to build a web app for Toko Pertanian Subur, an agricultural supply store in Indonesia. The app brings inventory and sales data together for the store owner.
-
-**My contributions**
-
-- Built the login, dashboard, inventory, stock history and stocktaking screens in React. Adapted the dashboard, inventory and history views for mobile.
-- Implemented the login endpoint in Express.js and managed authentication state and expired sessions with React Context.
-- Connected the frontend to REST APIs using Axios and integrated the team’s FastAPI data processing service.
-
-## What I’m learning
-
-I’m exploring how to keep React components easy to reuse, decide which state belongs in a component, and test what happens when an API request fails or a session expires.
-
-Outside web development, I enjoy computer networking and working through algorithms. Two recent exercises were building a ticketing system with an AVL tree in C++ and implementing Gaussian Naive Bayes in a spreadsheet.
-
-## Languages and tools
-
-| Area | Technologies |
-| --- | --- |
-| Languages | JavaScript, PHP, C++, SQL |
-| Frontend | React, HTML, CSS, Tailwind CSS, Vite, Axios |
-| Backend and database | Node.js, Express.js, PostgreSQL, REST APIs, JWT |
-| Design and development | Figma, Git, GitHub, Postman |
+[Email](mailto:gilbertcrumtotmey@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gilbert-christianr/) · [Instagram](https://www.instagram.com/gilbrt0_/)
 
 <details>
-<summary>GitHub stats</summary>
+<summary><b>💻 Technical Skills</b></summary>
 
-<p>
-  <img width="49%" alt="Gilbert’s GitHub activity" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GilbrtIF&amp;show_icons=true&amp;theme=algolia&amp;include_all_commits=true" />
-  <img width="45%" alt="Most used languages across Gilbert’s repositories" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=GilbrtIF&amp;layout=compact&amp;theme=algolia" />
+| Area | Technologies |
+|---|---|
+| Programming Languages | JavaScript, Python, PHP, C++, SQL |
+| Front-End | React, HTML, CSS, Tailwind CSS, Vite |
+| Back-End | Node.js, Express.js, REST API |
+| Database | PostgreSQL, MySQL, Supabase |
+| Data Processing | Pandas, NumPy, BeautifulSoup |
+| Networking | MikroTik, VLAN, DHCP, Routing |
+| Development Tools | Git, GitHub, Postman, VS Code |
+| Network Simulation | Cisco Packet Tracer, GNS3, WinBox |
+| Design | Figma |
+
+</details>
+
+<details>
+<summary><b>🎓 Education & Certifications</b></summary>
+
+### Education
+
+- **UPN "Veteran" Jawa Timur**  
+  Bachelor's Degree in Informatics — 2024–Present
+
+- **SMKN 1 Tanah Grogot**  
+  Computer and Network Engineering
+
+### Professional Certifications
+
+- MikroTik Certified Network Associate (MTCNA)
+- Junior IT Support — BNSP
+
+### Training & Programs
+
+- Asah 2026 — AI Full-Stack Developer, led by Dicoding
+- Fundamental Data Processing — Dicoding
+- Machine Learning for Beginners — Dicoding
+- Generative AI Fundamentals — Dicoding
+
+</details>
+
+<details>
+<summary><b>🌱 What I'm Currently Exploring</b></summary>
+
+- Building maintainable and reusable React components.
+- Designing RESTful APIs and relational databases.
+- Developing reliable data processing pipelines.
+- Exploring practical applications of generative AI.
+- Strengthening my knowledge of computer networking and IT infrastructure.
+
+</details>
+
+<details>
+<summary><b>📊 GitHub Statistics</b></summary>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GilbrtIF&show_icons=true&theme=algolia&include_all_commits=true" alt="GitHub Statistics" />
+  <img width="45%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=GilbrtIF&layout=compact&theme=algolia" alt="Most Used Languages" />
 </p>
 
 </details>
