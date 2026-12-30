@@ -1,72 +1,35 @@
-# Hi, I'm Gilbert 👋
+# Hi, I'm Gilbert 
 
-**Informatics Student at UPN "Veteran" Jawa Timur, Indonesia**
+I'm an Informatics student at UPN “Veteran” Jawa Timur in Indonesia.
 
-I enjoy building practical web applications, working with data, and exploring computer networks. My journey started with computer networking in vocational school and has grown into full-stack development and data analytics.
-
-Currently part of the **AI Full-Stack Developer** cohort at **Asah 2026**, led by Dicoding.
+I started with computer networking at SMKN 1 Tanah Grogot. During an IT data administration internship in Paser, I checked vehicle tax records against registration data and prepared Excel reports. Today I use Python, SQL and JavaScript to build tools for checking data and managing inventory.
 
 [Email](mailto:gilbertcrumtotmey@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gilbert-christianr/) · [Instagram](https://www.instagram.com/gilbrt0_/)
 
-<details>
-<summary><b>💻 Technical Skills</b></summary>
+## Selected projects
 
-| Area | Technologies |
-|---|---|
-| Programming Languages | JavaScript, Python, PHP, C++, SQL |
-| Front-End | React, HTML, CSS, Tailwind CSS, Vite |
-| Back-End | Node.js, Express.js, REST API |
-| Database | PostgreSQL, MySQL, Supabase |
-| Data Processing | Pandas, NumPy, BeautifulSoup |
-| Networking | MikroTik, VLAN, DHCP, Routing |
-| Development Tools | Git, GitHub, Postman, VS Code |
-| Network Simulation | Cisco Packet Tracer, GNS3, WinBox |
-| Design | Figma |
+| Project | What I worked on |
+| --- | --- |
+| [Fashion Product ETL](https://github.com/GilbrtIF/fashion-product-etl) | Built a Python pipeline that collected 1,000 product records across 50 pages. In a validation run, 867 records passed the cleaning rules and were saved to CSV, PostgreSQL and Google Sheets. |
+| [Bank Transaction Clustering](https://github.com/GilbrtIF/bank-transaction-clustering-classification) | Investigated why a classifier matched every K-Means label in the test set. A city lookup alone matched all 389 labels. Removing location reduced Random Forest accuracy to 53.98%. |
+| [titikStok](https://github.com/GilbrtIF/titikstok-showcase) | Built an inventory app for small businesses that checks available stock before saving an outgoing transaction. Used React, Express and PostgreSQL via Supabase. |
+| [SuburOnline](https://github.com/GilbrtIF/TokoSubur) | In a team project for an agricultural supply store, I built the dashboard, inventory screens and stock history, and implemented the Express login endpoint. |
+| [OpenJob REST API](https://github.com/GilbrtIF/openjob-rest-api) | Developed a recruitment API with PostgreSQL, JWT authentication, Redis caching and a RabbitMQ consumer for email notifications. |
+| [Diffusion Image Studio](https://github.com/GilbrtIF/diffusion-image-studio) | Tested how image-to-image strength changes a scene and how a mask can limit edits to one area using Stable Diffusion 1.5 on a laptop GPU. |
+
+## Networking and IT support
+
+I practice VLAN configuration, DHCP, static and dynamic routing, and MikroTik hotspot setup using WinBox, Cisco Packet Tracer and GNS3.
+
+**Certifications** · MikroTik Certified Network Associate (MTCNA) · Junior IT Support (BNSP)
+
+<details>
+<summary><strong>Education and training</strong></summary>
+
+- **UPN “Veteran” Jawa Timur** · BSc in Informatics, in progress since 2024
+- **SMKN 1 Tanah Grogot** · Computer and Network Engineering
+- **Asah 2026 by Dicoding** · AI Full-Stack Developer track
+- **Dicoding** · Data processing, machine learning and generative AI fundamentals
 
 </details>
 
-<details>
-<summary><b>🎓 Education & Certifications</b></summary>
-
-### Education
-
-- **UPN "Veteran" Jawa Timur**  
-  Bachelor's Degree in Informatics — 2024–Present
-
-- **SMKN 1 Tanah Grogot**  
-  Computer and Network Engineering
-
-### Professional Certifications
-
-- MikroTik Certified Network Associate (MTCNA)
-- Junior IT Support — BNSP
-
-### Training & Programs
-
-- Asah 2026 — AI Full-Stack Developer, led by Dicoding
-- Fundamental Data Processing — Dicoding
-- Machine Learning for Beginners — Dicoding
-- Generative AI Fundamentals — Dicoding
-
-</details>
-
-<details>
-<summary><b>🌱 What I'm Currently Exploring</b></summary>
-
-- Building maintainable and reusable React components.
-- Designing RESTful APIs and relational databases.
-- Developing reliable data processing pipelines.
-- Exploring practical applications of generative AI.
-- Strengthening my knowledge of computer networking and IT infrastructure.
-
-</details>
-
-<details>
-<summary><b>📊 GitHub Statistics</b></summary>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=GilbrtIF&show_icons=true&theme=algolia&include_all_commits=true" alt="GitHub Statistics" />
-  <img width="45%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=GilbrtIF&layout=compact&theme=algolia" alt="Most Used Languages" />
-</p>
-
-</details>
